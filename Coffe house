@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee House</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5efe6;
+            color: #382719;
+        }
+
+        header {
+            background-color: #382719;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #634832;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 90px 20px;
+            background-color: #d6b995;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .boton {
+            display: inline-block;
+            background-color: #382719;
+            color: white;
+            padding: 14px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .productos {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .producto {
+            display: inline-block;
+            background: white;
+            padding: 25px;
+            margin: 10px;
+            border-radius: 12px;
+            width: 180px;
+        }
+
+        footer {
+            background-color: #382719;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>☕ Coffee House</h1>
+        <p>Tu café favorito, en un solo lugar</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <section class="hero" id="inicio">
+        <h2>Bienvenido a Coffee House</h2>
+        <p>El mejor café para empezar bien tu día.</p>
+        <a href="#productos" class="boton">Ver nuestros cafés</a>
+    </section>
+
+    <section class="productos" id="productos">
+        <h2>Nuestros productos</h2>
+
+        <div class="producto">
+            <h3>☕ Espresso</h3>
+            <p>Un café intenso y delicioso.</p>
+            <strong>2,00 €</strong>
+        </div>
+
+        <div class="producto">
+            <h3>🥛 Cappuccino</h3>
+            <p>Café con leche y espuma cremosa.</p>
+            <strong>3,00 €</strong>
+        </div>
+
+        <div class="producto">
+            <h3>🧊 Café frío</h3>
+            <p>Perfecto para los días calurosos.</p>
+            <strong>3,50 €</strong>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <h2>Contacto</h2>
+        <p>¡Ven a visitarnos!</p>
+        <p>coffeehouse@email.com</p>
+        <p>© 2026 Coffee House</p>
+    </footer>
+
+</body>
+</html>
+
